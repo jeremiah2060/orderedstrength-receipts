@@ -1,0 +1,69 @@
+{
+  "month": "2026-11",
+  "scheme": "os-reveal-v1-sha256",
+  "graded": 52,
+  "within": 48,
+  "rate": 0.9231,
+  "athletes": 2,
+  "notGraded": {
+    "unanchored": 0,
+    "didNotRecompute": 0,
+    "malformed": 0,
+    "promisesUntested": 0,
+    "declinesMalformed": 0,
+    "retentionMalformed": 0,
+    "retentionSealedLate": 0
+  },
+  "declined": {
+    "total": 36,
+    "byReason": {
+      "longGap": 18,
+      "deload": 15,
+      "neverSeen": 3
+    }
+  },
+  "promises": {
+    "graded": 16,
+    "kept": 14,
+    "athletes": 2,
+    "calibration": [
+      {
+        "stated": "50-59",
+        "graded": 3,
+        "kept": 2,
+        "meanStated": 50
+      },
+      {
+        "stated": "60-69",
+        "graded": 2,
+        "kept": 1,
+        "meanStated": 65.5
+      },
+      {
+        "stated": "70-79",
+        "graded": 2,
+        "kept": 2,
+        "meanStated": 73.5
+      },
+      {
+        "stated": "80-89",
+        "graded": 4,
+        "kept": 4,
+        "meanStated": 83
+      },
+      {
+        "stated": "90-99",
+        "graded": 5,
+        "kept": 5,
+        "meanStated": 92
+      }
+    ],
+    "phoneVerdictsThatDisagreedWithThisGrading": 0
+  },
+  "retention": {
+    "graded": 0,
+    "kept": 0,
+    "athletes": 0,
+    "phoneVerdictsThatDisagreedWithThisGrading": 0
+  }
+}

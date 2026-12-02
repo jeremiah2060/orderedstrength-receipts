@@ -1,0 +1,3727 @@
+{
+  "month": "2026-11",
+  "scheme": "os-reveal-v1-sha256",
+  "calls": [
+    {
+      "commitment": "05ecf9e0bd0cd0ab02d74c1ee51cc532b47ec53afc47440a3aabd173203d6f0f",
+      "anchoredIn": "2026-11-19",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Single Arm Cable Pushdown"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "128333"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "165000"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "146667"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795124864"
+        }
+      ],
+      "nonce": "ca13f405349767dd7a43d3bbfe5785f8d0b42ef9fa92be30421429b20692978d",
+      "actual": "146667",
+      "within": true
+    },
+    {
+      "commitment": "16273de5b7ecfaceb8fb927d9e8fa5f9a3bbadb0adc1f18320fe7c6e63820f64",
+      "anchoredIn": "2026-11-18",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Close Grip Lat Pulldown"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "1129333"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "1452000"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "1290667"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795042954"
+        }
+      ],
+      "nonce": "e853ca94e8fc043aa4b6de94da278846e5ba785be8d24525a77ff74ba64d2b0a",
+      "actual": "1290667",
+      "within": true
+    },
+    {
+      "commitment": "16e5e89b8e07c6c53bc0a3e5550134bac8e47d6ae2dc4f152e99b5608f66d3f8",
+      "anchoredIn": "2026-11-06",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Sumo Squat"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "291176"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "368824"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "330000"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793985686"
+        }
+      ],
+      "nonce": "fb452ac13ecedbf3e032624f0ada9eddd6901843fe780f1cb70b9ee845ecdcea",
+      "actual": "322000",
+      "within": true
+    },
+    {
+      "commitment": "1a9e338a8ceee5659715e874b7ee912086c5a80b0b1964390518c4cba10d9803",
+      "anchoredIn": "2026-11-24",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Leg Extension"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "989333"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "1272000"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "1130667"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795553162"
+        }
+      ],
+      "nonce": "d62205326bfc1e12b9ab6741b36dc5a2ec2cb785608ebc1ab643be3dc7378cfe",
+      "actual": "998534",
+      "within": true
+    },
+    {
+      "commitment": "1d62d7f9a2ae9165eb0ffee70ae5f4bbdff306ffee0160a1e744b99830bf6833",
+      "anchoredIn": "2026-11-30",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Single Arm Cable Pushdown"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "129527"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "163807"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "146667"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1796044395"
+        }
+      ],
+      "nonce": "c49937a51edc00b72cfc04b0bbf37c6fed7b89d740466b6f9c8107c42a78e94b",
+      "actual": "219333",
+      "within": false
+    },
+    {
+      "commitment": "235af9e6f0cb945462bbd33d937175f4d1a11b21725ea1c54da2c01c804490c7",
+      "anchoredIn": "2026-11-18",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Overhead Press"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "606748"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "780105"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "693426"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795042954"
+        }
+      ],
+      "nonce": "ccb90b1b6a2cbce6c309cbd1201db10e88b6ded6d8542cdc90db2a524cf3bc6b",
+      "actual": "770000",
+      "within": true
+    },
+    {
+      "commitment": "3096a24f8b773d5e8657df7b0cf79142f412293b4e61fad3f7113340b7a39c8a",
+      "anchoredIn": "2026-11-13",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Belt Squat"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "424941"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "625059"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "525000"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794606700"
+        }
+      ],
+      "nonce": "9d24cf0cd4155d98b43d6c62ac53afb2fef2647f5f7da68507c0eda32c64dc60",
+      "actual": "439438",
+      "within": true
+    },
+    {
+      "commitment": "30b76349a321534b74c5e46bf4d5d604f891b471ba24cd29d74b1be2c2a2b295",
+      "anchoredIn": "2026-11-06",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Seated Dumbbell Lateral Raise"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "136280"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "178720"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "157500"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794006025"
+        }
+      ],
+      "nonce": "24eb91237d3d44f9b81f4fbb860aea61f4f654e69978b72b44b92526b988afbb",
+      "actual": "155000",
+      "within": true
+    },
+    {
+      "commitment": "377504c572b28db8dd2194968f58e95d7e9ce8c3f2c9af453bcdf3254d0bb0f0",
+      "anchoredIn": "2026-11-06",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Overhead Press"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "539351"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "707316"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "623333"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794006025"
+        }
+      ],
+      "nonce": "a5a0de2637ee7f0a3f5c76ee2243acbbf3d65861d6079b9d2255448ae3a9c8a5",
+      "actual": "600000",
+      "within": true
+    },
+    {
+      "commitment": "448e75896dd7af943df073143f14039c0415d0b4f7fff5b7b8327ae3927eef5c",
+      "anchoredIn": "2026-11-24",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Bulgarian Split Squat"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "395717"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "508779"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "452248"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795553162"
+        }
+      ],
+      "nonce": "aee43e20c5c7e4ff0705f498461decb202ff0b2a708c22c50e95ec1b55bab3bd",
+      "actual": "485398",
+      "within": true
+    },
+    {
+      "commitment": "45584293b0c75f9c47e0c66b4d5690c1885aa193e6d26f34646335c7ad70a868",
+      "anchoredIn": "2026-11-13",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Front Foot Elevated Reverse Lunge (Dumbbell)"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "273037"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "351047"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "312042"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794611334"
+        }
+      ],
+      "nonce": "758ba98eb0a7367bf65de9ea3a7a58b2bf61154c3ad2ef48bb751b85d146f632",
+      "actual": "312042",
+      "within": true
+    },
+    {
+      "commitment": "4570b0b3ecdd2282d36c65c320824440b8d443e1ad9560301c426ef55a86f20a",
+      "anchoredIn": "2026-11-10",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Dumbbell Bench Press"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "135641"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "171026"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "153333"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794331915"
+        }
+      ],
+      "nonce": "0f34db9e195e1d31e44a8aff9856108bed109324f848b61ee8f1ff9ecc2a828c",
+      "actual": "156667",
+      "within": true
+    },
+    {
+      "commitment": "4d7ae6a9a6ebea08cebad7b56f8888316f0cbe8a0425e6c5cccb53775ee45d3c",
+      "anchoredIn": "2026-11-05",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Wide Grip Lat Pulldown"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "370588"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "469412"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "420000"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793917485"
+        }
+      ],
+      "nonce": "5ca15e8bbc4b63597a823deef4f1aca6e3a39d3d7f1952780cc23fde39b024e0",
+      "actual": "420000",
+      "within": true
+    },
+    {
+      "commitment": "4fb03c21aad0945af1e457950fb6862d89ae9fe25bd72acf57f181ac18c7468b",
+      "anchoredIn": "2026-11-17",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Dumbbell Bench Press"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "131134"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "182199"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "143333"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794937197"
+        }
+      ],
+      "nonce": "38f3e927910cdce01c7fb5bce3652fe885cada1b90801257a73a6d09b6973251",
+      "actual": "146667",
+      "within": true
+    },
+    {
+      "commitment": "4fe54cc64b7a592f9a1b4252212a1b9b8f9cf1f1aa857c13162c3b4c92a24cb5",
+      "anchoredIn": "2026-11-26",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Seated Dumbbell Lateral Raise"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "78857"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "105143"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "92000"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795732870"
+        }
+      ],
+      "nonce": "1a1a8740919e22c6a307c4b08f897045a4c3e2a541c8bf733cbfe9920cb73326",
+      "actual": "76667",
+      "within": false
+    },
+    {
+      "commitment": "55d2c8918172faa9cafd35145c383f3fb6de19530e7083310e13e6826b48b250",
+      "anchoredIn": "2026-11-13",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Calf Raise (Dumbbell)"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "245522"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "361145"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "303333"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794611090"
+        }
+      ],
+      "nonce": "1615e2269af50281ab1d69c1d3df8ddf78212718c31f88738d265ed155c8a6b1",
+      "actual": "245833",
+      "within": true
+    },
+    {
+      "commitment": "5762c3d36c92afaf6ab339eaf680f1aa671f3366bbb3d6a179b379e3b8b13e1c",
+      "anchoredIn": "2026-11-17",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Seated Dumbbell Lateral Raise"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "71984"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "100016"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "69343"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794937197"
+        }
+      ],
+      "nonce": "787d1f579aa32f2c2d511ff632c4f4dd4f65ad53a712a90cc6e42faf9d7ebb87",
+      "actual": "83211",
+      "within": true
+    },
+    {
+      "commitment": "5840cc610f87d6a623bcbf9e2a38f779e7e41d2cffa6057d8316215d8afdf0c5",
+      "anchoredIn": "2026-11-17",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Incline Dumbbell Curl"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "62777"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "87223"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "71667"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794937197"
+        }
+      ],
+      "nonce": "46ea47a95dd2725d45d5f27579357814ed8cdb355fd10f02d0cd36d8b7144808",
+      "actual": "71667",
+      "within": true
+    },
+    {
+      "commitment": "5a047b3ba3ff4b35e84badd0b4ac38a4babaa93c13ed39a855807c4668294e33",
+      "anchoredIn": "2026-11-05",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Seated Dumbbell Lateral Raise"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "63235"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "80098"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "71667"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793917485"
+        }
+      ],
+      "nonce": "5f76a57c2eebf95df4186d4527f18bd949b2e47d1b4b497d462ce4da63ce9acd",
+      "actual": "86000",
+      "within": false
+    },
+    {
+      "commitment": "5d95e9eef3d0fd19bd732baee902c3438347766600241c8d2220387cd0d8d0a3",
+      "anchoredIn": "2026-11-11",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Seated Leg Curl"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "389116"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "477551"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "433333"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794437891"
+        }
+      ],
+      "nonce": "2a2629c4b71793d5265e5dc701e88cac8508d3ee01b0701ac3876682ec7e7268",
+      "actual": "458333",
+      "within": true
+    },
+    {
+      "commitment": "601de55479fdef8a16b7c44b3dabba87cf4f6f8ee1055ded65eb383f43d38f37",
+      "anchoredIn": "2026-11-10",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Incline Dumbbell Curl"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "66346"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "83654"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "75000"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794331915"
+        }
+      ],
+      "nonce": "e6bf569de425ee21f5b84b84c3a77e663881f5472c74a5feba770a53f399219d",
+      "actual": "75000",
+      "within": true
+    },
+    {
+      "commitment": "61fbf7ca525c9b962003a2079f6404ed84ce15cec19292c5275268117dec6c9d",
+      "anchoredIn": "2026-11-26",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Seated Cable Row"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "315429"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "420571"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "368000"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795732870"
+        }
+      ],
+      "nonce": "852c8fd72df57ff8dc0cbb1bebe0a28bef884158d96a735f3848757c15feacf6",
+      "actual": "368000",
+      "within": true
+    },
+    {
+      "commitment": "6276962c2c7d284468a07dca0f1e5ee6ef1797d74b028a905979e77b388e7d53",
+      "anchoredIn": "2026-11-03",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Dumbbell Bench Press"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "519161"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "680839"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "600000"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793746972"
+        }
+      ],
+      "nonce": "a994bb7a9b1d301b34b19d115a4d72cc12ded337c8c759f350d43bd6a034c26e",
+      "actual": "548333",
+      "within": true
+    },
+    {
+      "commitment": "63493b2ad9d8a4c149a3867b0652c164050657d5d07044b18505062f06481a02",
+      "anchoredIn": "2026-11-05",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Dumbbell Bench Press"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "132353"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "167647"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "150000"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793917485"
+        }
+      ],
+      "nonce": "d3e83c5de2b7358b54399343be91e5299a07be773eb194d710a21c7cc9da8fa9",
+      "actual": "153333",
+      "within": true
+    },
+    {
+      "commitment": "6523b443f8fb7243404b9c1595451bf8504827d76cc5458a820d5543152421d9",
+      "anchoredIn": "2026-11-17",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Close Grip Lat Pulldown"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "310534"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "431460"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "370997"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794937197"
+        }
+      ],
+      "nonce": "b17ce2e9c3d5c3b12ca318fbb122b89a11e7a3b7d2da05884310e9de14c5b958",
+      "actual": "368000",
+      "within": true
+    },
+    {
+      "commitment": "657dcea572f85de98618f0c0772fda7484e5e4d0f93d6063918d4319085a17b4",
+      "anchoredIn": "2026-11-06",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Close Grip Lat Pulldown"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "1074087"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "1408580"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "1241333"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794006025"
+        }
+      ],
+      "nonce": "3b6b008d32b870b42c60e268641b34e5a37d092debfd8e473dfdaedbb6686df8",
+      "actual": "1261333",
+      "within": true
+    },
+    {
+      "commitment": "73ae1cd1d223cc66fcaa75d97a2da3fb0d61165840dbd4575ae709c712ed0cbd",
+      "anchoredIn": "2026-11-30",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Barbell Bench Press"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "1286021"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "1626370"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "1456195"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1796044395"
+        }
+      ],
+      "nonce": "8ee8f2e0e4f07dbef92d22b085039b00fd883e1301a150524cf69845e769099d",
+      "actual": "1350000",
+      "within": true
+    },
+    {
+      "commitment": "8320bacfff69d1efbed357ef405f31f787507cb4130d03d3aa66f0033c93f071",
+      "anchoredIn": "2026-11-05",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Leg Curl"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "921799"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "1208867"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "1065333"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793918036"
+        }
+      ],
+      "nonce": "8980e729b10a017a5cf167cd405816bd84c2a3322b0aad8af9d6a909fa82f2ff",
+      "actual": "1088000",
+      "within": true
+    },
+    {
+      "commitment": "84d7f2a552fc53a2cffb1f8bc312f39a7c0caf44443449c4c9254d11122011d6",
+      "anchoredIn": "2026-11-12",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Incline Dumbbell Curl"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "156771"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "201562"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "179167"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794519000"
+        }
+      ],
+      "nonce": "2cdcc721bb43852b5a5836a8d39b5bb57cbd89db9e2b13ed3b237ec12af01f52",
+      "actual": "187500",
+      "within": true
+    },
+    {
+      "commitment": "866c121526669813b64215cecefd488a9a3c76000cbfe55aa263d33d943f24f4",
+      "anchoredIn": "2026-11-03",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Close Grip Lat Pulldown"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "1015248"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "1331418"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "1173333"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793746972"
+        }
+      ],
+      "nonce": "15b66ff19ab62758035580601912a15b63fe4c50a7b713a68393b592e9235307",
+      "actual": "1241333",
+      "within": true
+    },
+    {
+      "commitment": "886c596a28e30f2bd6d33c172ef819474e2f841cfb0696d23169d20c6878f6ed",
+      "anchoredIn": "2026-11-11",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Conventional Deadlift (Trap Bar)"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "757279"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "929388"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "843333"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794437891"
+        }
+      ],
+      "nonce": "acb43ee3e9718a3f1bc06a36326a38771de649c3981fbc3a6906f79dbca8a28c",
+      "actual": "806667",
+      "within": true
+    },
+    {
+      "commitment": "8b475802471c947c566dbdb7fd44c892b32886c3522437155257ce047a112661",
+      "anchoredIn": "2026-11-02",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Front Foot Elevated Reverse Lunge (Dumbbell)"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "339008"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "423761"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "381385"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793658687"
+        }
+      ],
+      "nonce": "22f2992a40a7d44d69e45c82dd18a2459457bb636471502c5c09d126ae1d22cc",
+      "actual": "312042",
+      "within": false
+    },
+    {
+      "commitment": "97789e21c02bb3792752a2217e87d981e5e302cdedaec25e6cb0908ffdedd7d2",
+      "anchoredIn": "2026-11-10",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Seated Dumbbell Lateral Raise"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "76077"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "95923"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "86000"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794331915"
+        }
+      ],
+      "nonce": "4ceb1c6ad9dd629c950be3ec7e2327a8411e73536690829159ce600f6604b1ce",
+      "actual": "86000",
+      "within": true
+    },
+    {
+      "commitment": "98bacfd041e20d25a252d8f64179895844c4b13cad5a033be17a424039693dec",
+      "anchoredIn": "2026-11-11",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Front Foot Elevated Reverse Lunge (Dumbbell)"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "124534"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "152837"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "138685"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794437891"
+        }
+      ],
+      "nonce": "58d7f7a6e33fb2c7903eb9ef2c31995ff1133f236a77deb31f3ba16a87468862",
+      "actual": "146667",
+      "within": true
+    },
+    {
+      "commitment": "9c7d4cfc6ab545829aa3282454fc4bfd3b69da59edc445b03b3a7a6038a29bdd",
+      "anchoredIn": "2026-11-25",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Barbell Bench Press"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "1155000"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "1485000"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "1320000"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795648565"
+        }
+      ],
+      "nonce": "aa96c4447cb0027219a68bb7ef8062049c231d13c8701ca0982c3e01e1eff3e2",
+      "actual": "1456195",
+      "within": true
+    },
+    {
+      "commitment": "a2ca5b23a9a57d059c9846c3ba76ea041f988ead9802ca3d064c9c506c41bf1e",
+      "anchoredIn": "2026-11-10",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Seated Cable Row"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "363282"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "458051"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "410667"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794331915"
+        }
+      ],
+      "nonce": "3a567b4b3ca755d520464676d7a69da7b1fa8d68a378bb97feab02fed34d118b",
+      "actual": "420000",
+      "within": true
+    },
+    {
+      "commitment": "b598b7599d692b0af7d1bf43ff51404ef9ff425df03eab09cfdd7be57316c066",
+      "anchoredIn": "2026-11-18",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Seated Dumbbell Lateral Raise"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "177917"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "228750"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "203333"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795042954"
+        }
+      ],
+      "nonce": "1e80b5364d4ef7a620a057bf0a892d7b385af01da3a336ecad9b9c8cc749148d",
+      "actual": "216667",
+      "within": true
+    },
+    {
+      "commitment": "b7247c643dc29e19fe1a089c045a4bfcc67b1542699a458d0faa6cb8fde62a8a",
+      "anchoredIn": "2026-11-25",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Close Grip Lat Pulldown"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "1129333"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "1452000"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "1290667"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795648565"
+        }
+      ],
+      "nonce": "95a98e491fab72a3ab035a3c1e66d3b148df03c364d28bc326ecb655e2e87dad",
+      "actual": "1290667",
+      "within": true
+    },
+    {
+      "commitment": "c154c900b36e6ba91972fc089a974ceb3c03c3fb2b81a32568addd364c05976c",
+      "anchoredIn": "2026-11-19",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Incline Dumbbell Curl"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "164063"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "210938"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "187500"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795124864"
+        }
+      ],
+      "nonce": "7f7a2d006397ca8a82ea40c2f72d9fa18e460311170d2cc654c6993b63f1573d",
+      "actual": "183333",
+      "within": true
+    },
+    {
+      "commitment": "c556946bfc67a89f7b6f0ff1a54336d52a49e51fae5e725687adc7b2cf36b55f",
+      "anchoredIn": "2026-11-06",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Front Foot Elevated Reverse Lunge (Dumbbell)"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "119712"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "151635"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "135673"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793985686"
+        }
+      ],
+      "nonce": "ea664bb4ef06f3e271cd60bcd50577c886323a2e5ae7c3d2756bf708fde2b9ad",
+      "actual": "138685",
+      "within": true
+    },
+    {
+      "commitment": "c8ca4490e463d715a61f745d892ac1882a5b338dfc648812bcd08f1d34bca5e7",
+      "anchoredIn": "2026-11-05",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Seated Cable Row"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "354118"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "448549"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "401333"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793917485"
+        }
+      ],
+      "nonce": "92587a02285892f0dd85a163c73f2d961949059821cf41eb76b9435bce17b2ec",
+      "actual": "410667",
+      "within": true
+    },
+    {
+      "commitment": "c9ba6edd7272835ee5fcf8b6396401354970f54623b0d0672cbb01da5e7ce8d5",
+      "anchoredIn": "2026-11-26",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Dumbbell Bench Press"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "130876"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "174501"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "152689"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795732870"
+        }
+      ],
+      "nonce": "1f13e09e43423aea36225f14686ce2f76654626470e21e120c99c6583411c659",
+      "actual": "156942",
+      "within": true
+    },
+    {
+      "commitment": "ca41e1f5f93f5ecf36c349ea565ea4bb507006940a2cb6a36a3fcd5ebcac2439",
+      "anchoredIn": "2026-11-17",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Seated Cable Row"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "351551"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "488449"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "360000"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794937197"
+        }
+      ],
+      "nonce": "11bab33aef0e518496b6520c68d2a777f1c09dd213a6c9b5cb2df32d593fba45",
+      "actual": "360000",
+      "within": true
+    },
+    {
+      "commitment": "cd80c9a2d62284e35ec8f32a316a4e4a9a6656906649c2c4089246a5d17462f6",
+      "anchoredIn": "2026-11-18",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Barbell Bench Press"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "1130620"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "1453654"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "1292137"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795042954"
+        }
+      ],
+      "nonce": "92eb03728cb77e2d7dd939c3289956fe8f700aa8ba7a0e01a1c483ac4c85c9b3",
+      "actual": "1320000",
+      "within": true
+    },
+    {
+      "commitment": "d141b4152293784f1c79ab0bed491d4afe500914a564c66aecfe8c0fe139d9cb",
+      "anchoredIn": "2026-11-10",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Dumbbell Shoulder Press"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "97308"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "122692"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "110000"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794331915"
+        }
+      ],
+      "nonce": "3c8131addbd9378b0a647585a0cf4ccf70e7a5362763645106e971ef293b1caa",
+      "actual": "107500",
+      "within": true
+    },
+    {
+      "commitment": "d6dc3187be3118788de2bcc17f566405d25ba19e4e15a4acaf075216e1638d9f",
+      "anchoredIn": "2026-11-26",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Overhead Press"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "192831"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "257108"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "219719"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795732870"
+        }
+      ],
+      "nonce": "5ce4806e78fc0e0440ab5b5725fdb3dd7128af2bbfdce4a99ec99d17b69784b0",
+      "actual": "213764",
+      "within": true
+    },
+    {
+      "commitment": "d9e2d0d60513294fb0e4d6d28bc0b7ea7d44ed32a1a9bc696817decec85c3e62",
+      "anchoredIn": "2026-11-10",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Barbell Back Squat"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "1602585"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "2003232"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "1802909"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794310787"
+        }
+      ],
+      "nonce": "92c02876e9a223819b964645b12a4b4f79d678046eb5d90db720c29a2b84891f",
+      "actual": "1801667",
+      "within": true
+    },
+    {
+      "commitment": "e9beeced0c0e4775586c6044075527f3068aea4a746dd5eaae8bb2ee548ad476",
+      "anchoredIn": "2026-11-06",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Sumo Squat"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "284118"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "359882"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "322000"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793922158"
+        }
+      ],
+      "nonce": "34d11ecb5d35342b249db77eee407685e0f0aa4c9704eea05bba1f4e7237caea",
+      "actual": "330000",
+      "within": true
+    },
+    {
+      "commitment": "edd477f403c168b863aacf60cef92c5de6d03c529d6ba1efb247d8b771f6be2a",
+      "anchoredIn": "2026-11-06",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Chest Supported Row"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "406676"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "533324"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "470000"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794006025"
+        }
+      ],
+      "nonce": "d7ce1a849def3108b5cd94445ae84fa120aeaefcbac231fe8fd69b2c3d628e14",
+      "actual": "470000",
+      "within": true
+    },
+    {
+      "commitment": "f0222dbaa3495a1a2746239a17d00fa6265d14e847e2b2f12ec2c65f32cbf57a",
+      "anchoredIn": "2026-11-03",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Seated Dumbbell Lateral Raise"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "121138"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "158862"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "140000"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793746972"
+        }
+      ],
+      "nonce": "14e395587b1023a4ac42c6d69689156da33e941d5294bd15bd0a3b2e473f6b96",
+      "actual": "157500",
+      "within": true
+    },
+    {
+      "commitment": "f52b4d6eb896de0074fee566852cd022d0a9a2ae25311349cde94dcc80a6d9dd",
+      "anchoredIn": "2026-11-03",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Front Foot Elevated Reverse Lunge (Dumbbell)"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "119712"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "151635"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "135673"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793747292"
+        }
+      ],
+      "nonce": "a0c41c69b5f27cbbd0d2b34c7c7bff729045ac07628d829e57e163239da3910a",
+      "actual": "135673",
+      "within": true
+    },
+    {
+      "commitment": "fbf1b7d432ef2c1c2d735e7346455c9af0071328089ea7ab4849d4b642b0a0c4",
+      "anchoredIn": "2026-11-26",
+      "fields": [
+        {
+          "key": "kind",
+          "value": "session-forecast"
+        },
+        {
+          "key": "exercise",
+          "value": "Close Grip Lat Pulldown"
+        },
+        {
+          "key": "bandLowKg",
+          "value": "317997"
+        },
+        {
+          "key": "bandHighKg",
+          "value": "423996"
+        },
+        {
+          "key": "naiveBaselineKg",
+          "value": "368000"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795732870"
+        }
+      ],
+      "nonce": "525b74e055b80013239f2ef4af2f5832201fe28bb8fa0a4a54e25075738f182b",
+      "actual": "346667",
+      "within": true
+    }
+  ],
+  "promises": [
+    {
+      "commitment": "2541cfee8b97bbbd97ef9215a0c32649841c86436ccf0c8150effb4327ea43d3",
+      "anchoredIn": "2026-11-13",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "2"
+        },
+        {
+          "key": "kind",
+          "value": "set-promise"
+        },
+        {
+          "key": "exercise",
+          "value": "Front Foot Elevated Reverse Lunge (Dumbbell)"
+        },
+        {
+          "key": "loadKg",
+          "value": "225000"
+        },
+        {
+          "key": "reps",
+          "value": "10"
+        },
+        {
+          "key": "reserve",
+          "value": "2"
+        },
+        {
+          "key": "voice",
+          "value": "personal"
+        },
+        {
+          "key": "statedPercent",
+          "value": "50"
+        },
+        {
+          "key": "basis",
+          "value": "9"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794612594"
+        }
+      ],
+      "nonce": "b81c65b5abd0872ba6401b666f29b22904c4517b3783b713329e3ca1a96af98b",
+      "outcome": [
+        {
+          "key": "loggedKg",
+          "value": "225000"
+        },
+        {
+          "key": "loggedReps",
+          "value": "10"
+        },
+        {
+          "key": "typedReserve",
+          "value": "2"
+        }
+      ],
+      "statedPercent": 50,
+      "kept": true
+    },
+    {
+      "commitment": "312b1743a4d7e1f1662229d77a549fc338e823227029029854356e4d272b86bb",
+      "anchoredIn": "2026-11-12",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "2"
+        },
+        {
+          "key": "kind",
+          "value": "set-promise"
+        },
+        {
+          "key": "exercise",
+          "value": "Dumbbell Bench Press"
+        },
+        {
+          "key": "loadKg",
+          "value": "100000"
+        },
+        {
+          "key": "reps",
+          "value": "5"
+        },
+        {
+          "key": "reserve",
+          "value": "1"
+        },
+        {
+          "key": "voice",
+          "value": "personal"
+        },
+        {
+          "key": "statedPercent",
+          "value": "92"
+        },
+        {
+          "key": "basis",
+          "value": "12"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794519073"
+        }
+      ],
+      "nonce": "8763bdf7f9cc56d14e2783abe89a56e1c29bfdeeb85d23a35fa4c06f1929ba6a",
+      "outcome": [
+        {
+          "key": "loggedKg",
+          "value": "100000"
+        },
+        {
+          "key": "loggedReps",
+          "value": "10"
+        },
+        {
+          "key": "typedReserve",
+          "value": "2"
+        }
+      ],
+      "statedPercent": 92,
+      "kept": true
+    },
+    {
+      "commitment": "51b067767a8b23cf63545f37ebf3eef12bdd0fcf59366681bd74c307788f0855",
+      "anchoredIn": "2026-11-17",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "2"
+        },
+        {
+          "key": "kind",
+          "value": "set-promise"
+        },
+        {
+          "key": "exercise",
+          "value": "Dumbbell Bench Press"
+        },
+        {
+          "key": "loadKg",
+          "value": "100000"
+        },
+        {
+          "key": "reps",
+          "value": "10"
+        },
+        {
+          "key": "reserve",
+          "value": "1"
+        },
+        {
+          "key": "voice",
+          "value": "personal"
+        },
+        {
+          "key": "statedPercent",
+          "value": "92"
+        },
+        {
+          "key": "basis",
+          "value": "12"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794937197"
+        }
+      ],
+      "nonce": "4adefbca7b0bc7037e5acb9ab4e3c16abaf379be74dc97afc3e9fc22ddd62a98",
+      "outcome": [
+        {
+          "key": "loggedKg",
+          "value": "100000"
+        },
+        {
+          "key": "loggedReps",
+          "value": "12"
+        },
+        {
+          "key": "typedReserve",
+          "value": "2"
+        }
+      ],
+      "statedPercent": 92,
+      "kept": true
+    },
+    {
+      "commitment": "57ea5aab7fdcd8057634e557d82a373496003fcbd5e35fed92a01c568becaa74",
+      "anchoredIn": "2026-11-05",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "2"
+        },
+        {
+          "key": "kind",
+          "value": "set-promise"
+        },
+        {
+          "key": "exercise",
+          "value": "Dumbbell Bench Press"
+        },
+        {
+          "key": "loadKg",
+          "value": "100000"
+        },
+        {
+          "key": "reps",
+          "value": "9"
+        },
+        {
+          "key": "reserve",
+          "value": "2"
+        },
+        {
+          "key": "voice",
+          "value": "personal"
+        },
+        {
+          "key": "statedPercent",
+          "value": "63"
+        },
+        {
+          "key": "basis",
+          "value": "10"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793917572"
+        }
+      ],
+      "nonce": "3a7b2296a53e41b00461a28f0a226b3215fc34553fbb719f1def64cb0667e61e",
+      "outcome": [
+        {
+          "key": "loggedKg",
+          "value": "100000"
+        },
+        {
+          "key": "loggedReps",
+          "value": "10"
+        },
+        {
+          "key": "typedReserve",
+          "value": "2"
+        }
+      ],
+      "statedPercent": 63,
+      "kept": true
+    },
+    {
+      "commitment": "6174fd1f7ba338df771c7fd390c0c3829dcee747a542224484341cf1f8d0efbf",
+      "anchoredIn": "2026-11-17",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "2"
+        },
+        {
+          "key": "kind",
+          "value": "set-promise"
+        },
+        {
+          "key": "exercise",
+          "value": "Incline Dumbbell Curl"
+        },
+        {
+          "key": "loadKg",
+          "value": "50000"
+        },
+        {
+          "key": "reps",
+          "value": "12"
+        },
+        {
+          "key": "reserve",
+          "value": "1"
+        },
+        {
+          "key": "voice",
+          "value": "textbook"
+        },
+        {
+          "key": "statedPercent",
+          "value": "50"
+        },
+        {
+          "key": "basis",
+          "value": "9"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794938940"
+        }
+      ],
+      "nonce": "f14b0c808a12da64cbc3adbfc2dcf42a9d25e21dcc10720a3cc9ae6cd4badbd8",
+      "outcome": [
+        {
+          "key": "loggedKg",
+          "value": "50000"
+        },
+        {
+          "key": "loggedReps",
+          "value": "12"
+        },
+        {
+          "key": "typedReserve",
+          "value": "1"
+        }
+      ],
+      "statedPercent": 50,
+      "kept": true
+    },
+    {
+      "commitment": "6208bf6ae75da725cd3a801e6e8f6540832b50d42da2cc6fbd1f450d75d99bea",
+      "anchoredIn": "2026-11-19",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "2"
+        },
+        {
+          "key": "kind",
+          "value": "set-promise"
+        },
+        {
+          "key": "exercise",
+          "value": "Dumbbell Bench Press"
+        },
+        {
+          "key": "loadKg",
+          "value": "80000"
+        },
+        {
+          "key": "reps",
+          "value": "14"
+        },
+        {
+          "key": "reserve",
+          "value": "4"
+        },
+        {
+          "key": "voice",
+          "value": "personal"
+        },
+        {
+          "key": "statedPercent",
+          "value": "92"
+        },
+        {
+          "key": "basis",
+          "value": "12"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795123032"
+        }
+      ],
+      "nonce": "ca7927ebf36ed35f695d453d949f71b175c7e7d93979c74da5cfdf2fab6caf6a",
+      "outcome": [
+        {
+          "key": "loggedKg",
+          "value": "75000"
+        },
+        {
+          "key": "loggedReps",
+          "value": "15"
+        },
+        {
+          "key": "typedReserve",
+          "value": "4"
+        }
+      ],
+      "statedPercent": 92,
+      "kept": true
+    },
+    {
+      "commitment": "68dbdabf99f49cd700dd062a3332e980e7f2b053d10ec5fd334bd6766ea4d1d1",
+      "anchoredIn": "2026-11-25",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "2"
+        },
+        {
+          "key": "kind",
+          "value": "set-promise"
+        },
+        {
+          "key": "exercise",
+          "value": "Close Grip Lat Pulldown"
+        },
+        {
+          "key": "loadKg",
+          "value": "880000"
+        },
+        {
+          "key": "reps",
+          "value": "5"
+        },
+        {
+          "key": "reserve",
+          "value": "0"
+        },
+        {
+          "key": "voice",
+          "value": "textbook"
+        },
+        {
+          "key": "statedPercent",
+          "value": "92"
+        },
+        {
+          "key": "basis",
+          "value": "12"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795648504"
+        }
+      ],
+      "nonce": "4d47dff4baa4572d9e4234d38841a6c43961f25e0fe655ef81eb07268ffa58e5",
+      "outcome": [
+        {
+          "key": "loggedKg",
+          "value": "880000"
+        },
+        {
+          "key": "loggedReps",
+          "value": "13"
+        },
+        {
+          "key": "typedReserve",
+          "value": "1"
+        }
+      ],
+      "statedPercent": 92,
+      "kept": true
+    },
+    {
+      "commitment": "7de42be94e6e3d9749c413f998d074ef0f9e9fd5b32c783cee50d3f51aacd6ec",
+      "anchoredIn": "2026-11-17",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "2"
+        },
+        {
+          "key": "kind",
+          "value": "set-promise"
+        },
+        {
+          "key": "exercise",
+          "value": "Seated Cable Row"
+        },
+        {
+          "key": "loadKg",
+          "value": "240000"
+        },
+        {
+          "key": "reps",
+          "value": "10"
+        },
+        {
+          "key": "reserve",
+          "value": "1"
+        },
+        {
+          "key": "voice",
+          "value": "personal"
+        },
+        {
+          "key": "statedPercent",
+          "value": "80"
+        },
+        {
+          "key": "basis",
+          "value": "9"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794938075"
+        }
+      ],
+      "nonce": "cf890399416bb33f1acae11bc842d4c6c63ac53e0dfe9105363eb90ecebce6ad",
+      "outcome": [
+        {
+          "key": "loggedKg",
+          "value": "240000"
+        },
+        {
+          "key": "loggedReps",
+          "value": "14"
+        },
+        {
+          "key": "typedReserve",
+          "value": "1"
+        }
+      ],
+      "statedPercent": 80,
+      "kept": true
+    },
+    {
+      "commitment": "81ec9b6ea0c3956ea657c301f8c117769934b9aaa0846197c4d84873ad95033f",
+      "anchoredIn": "2026-11-12",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "2"
+        },
+        {
+          "key": "kind",
+          "value": "set-promise"
+        },
+        {
+          "key": "exercise",
+          "value": "Dumbbell Bench Press"
+        },
+        {
+          "key": "loadKg",
+          "value": "100000"
+        },
+        {
+          "key": "reps",
+          "value": "8"
+        },
+        {
+          "key": "reserve",
+          "value": "1"
+        },
+        {
+          "key": "voice",
+          "value": "personal"
+        },
+        {
+          "key": "statedPercent",
+          "value": "84"
+        },
+        {
+          "key": "basis",
+          "value": "12"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794519264"
+        }
+      ],
+      "nonce": "6d809556ba1f67c6daa0ddaca53c333ff30a490bf6a1759d751c7c84ab7a051f",
+      "outcome": [
+        {
+          "key": "loggedKg",
+          "value": "100000"
+        },
+        {
+          "key": "loggedReps",
+          "value": "10"
+        },
+        {
+          "key": "typedReserve",
+          "value": "2"
+        }
+      ],
+      "statedPercent": 84,
+      "kept": true
+    },
+    {
+      "commitment": "8df95b48121c0aef99663b8bd73d8580fa60f61f544f87dc2974985dea03a72c",
+      "anchoredIn": "2026-11-26",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "2"
+        },
+        {
+          "key": "kind",
+          "value": "set-promise"
+        },
+        {
+          "key": "exercise",
+          "value": "Face Pull"
+        },
+        {
+          "key": "loadKg",
+          "value": "400000"
+        },
+        {
+          "key": "reps",
+          "value": "16"
+        },
+        {
+          "key": "reserve",
+          "value": "4"
+        },
+        {
+          "key": "voice",
+          "value": "textbook"
+        },
+        {
+          "key": "statedPercent",
+          "value": "50"
+        },
+        {
+          "key": "basis",
+          "value": "9"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795733924"
+        }
+      ],
+      "nonce": "c8177ae57f8a715680f54210a88797f2d39822f6417254f623b21e3935026a16",
+      "outcome": [
+        {
+          "key": "loggedKg",
+          "value": "400000"
+        },
+        {
+          "key": "loggedReps",
+          "value": "16"
+        },
+        {
+          "key": "typedReserve",
+          "value": "3"
+        }
+      ],
+      "statedPercent": 50,
+      "kept": false
+    },
+    {
+      "commitment": "9aae3ccec2b1278d7798a4ccbe40d04525a16203ca59a9e37f181fa95e22d96f",
+      "anchoredIn": "2026-11-12",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "2"
+        },
+        {
+          "key": "kind",
+          "value": "set-promise"
+        },
+        {
+          "key": "exercise",
+          "value": "Dumbbell Bench Press"
+        },
+        {
+          "key": "loadKg",
+          "value": "100000"
+        },
+        {
+          "key": "reps",
+          "value": "7"
+        },
+        {
+          "key": "reserve",
+          "value": "1"
+        },
+        {
+          "key": "voice",
+          "value": "personal"
+        },
+        {
+          "key": "statedPercent",
+          "value": "84"
+        },
+        {
+          "key": "basis",
+          "value": "12"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794518945"
+        }
+      ],
+      "nonce": "a393267cfeebc38d50e8f8c216114caa8d85488891f8f27890a1b94839e7ea5c",
+      "outcome": [
+        {
+          "key": "loggedKg",
+          "value": "100000"
+        },
+        {
+          "key": "loggedReps",
+          "value": "10"
+        },
+        {
+          "key": "typedReserve",
+          "value": "3"
+        }
+      ],
+      "statedPercent": 84,
+      "kept": true
+    },
+    {
+      "commitment": "ad9f3234a906bdf17401b93719ae0228ce7f7c85e894b0a4f48bcd64648433e6",
+      "anchoredIn": "2026-11-17",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "2"
+        },
+        {
+          "key": "kind",
+          "value": "set-promise"
+        },
+        {
+          "key": "exercise",
+          "value": "Seated Cable Row"
+        },
+        {
+          "key": "loadKg",
+          "value": "240000"
+        },
+        {
+          "key": "reps",
+          "value": "10"
+        },
+        {
+          "key": "reserve",
+          "value": "1"
+        },
+        {
+          "key": "voice",
+          "value": "personal"
+        },
+        {
+          "key": "statedPercent",
+          "value": "77"
+        },
+        {
+          "key": "basis",
+          "value": "8"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794937594"
+        }
+      ],
+      "nonce": "609b826e2d508669eab62a15742373e0bc0d95d03c504cfa5035a7f3b916ebe1",
+      "outcome": [
+        {
+          "key": "loggedKg",
+          "value": "240000"
+        },
+        {
+          "key": "loggedReps",
+          "value": "14"
+        },
+        {
+          "key": "typedReserve",
+          "value": "1"
+        }
+      ],
+      "statedPercent": 77,
+      "kept": true
+    },
+    {
+      "commitment": "b92b6303d1dfea0521c96dfe163e1c53f8de2a7d1bbf0dd92fc4365d9a802450",
+      "anchoredIn": "2026-11-19",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "2"
+        },
+        {
+          "key": "kind",
+          "value": "set-promise"
+        },
+        {
+          "key": "exercise",
+          "value": "Dumbbell Bench Press"
+        },
+        {
+          "key": "loadKg",
+          "value": "75000"
+        },
+        {
+          "key": "reps",
+          "value": "14"
+        },
+        {
+          "key": "reserve",
+          "value": "4"
+        },
+        {
+          "key": "voice",
+          "value": "personal"
+        },
+        {
+          "key": "statedPercent",
+          "value": "84"
+        },
+        {
+          "key": "basis",
+          "value": "12"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795124119"
+        }
+      ],
+      "nonce": "2ff206b4870e07d801295287be34a16c9b648eb966012042dfe8ca7c78b2a49a",
+      "outcome": [
+        {
+          "key": "loggedKg",
+          "value": "75000"
+        },
+        {
+          "key": "loggedReps",
+          "value": "16"
+        },
+        {
+          "key": "typedReserve",
+          "value": "4"
+        }
+      ],
+      "statedPercent": 84,
+      "kept": true
+    },
+    {
+      "commitment": "d6beb05f5f608cda454cf642908aa6e48050745e0205eb44d006d9f95b54d5dd",
+      "anchoredIn": "2026-11-10",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "2"
+        },
+        {
+          "key": "kind",
+          "value": "goal-date"
+        },
+        {
+          "key": "exercise",
+          "value": "Seated Cable Row"
+        },
+        {
+          "key": "targetKg",
+          "value": "425000"
+        },
+        {
+          "key": "dueBy",
+          "value": "1795543471"
+        },
+        {
+          "key": "statedPercent",
+          "value": "68"
+        },
+        {
+          "key": "basis",
+          "value": "10"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794333871"
+        }
+      ],
+      "nonce": "aacaad3e614b5137a03aba1ffa0d7241121efe74c6bffaf19e142c40b8e5f5bd",
+      "outcome": [
+        {
+          "key": "estimatedMaxKg",
+          "value": "360000"
+        }
+      ],
+      "statedPercent": 68,
+      "kept": false
+    },
+    {
+      "commitment": "ea50794d78cb206d15e0bcb8506d9a6408872d19e5d750392ad1de499e49bbb9",
+      "anchoredIn": "2026-11-17",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "2"
+        },
+        {
+          "key": "kind",
+          "value": "set-promise"
+        },
+        {
+          "key": "exercise",
+          "value": "Dumbbell Bench Press"
+        },
+        {
+          "key": "loadKg",
+          "value": "100000"
+        },
+        {
+          "key": "reps",
+          "value": "10"
+        },
+        {
+          "key": "reserve",
+          "value": "1"
+        },
+        {
+          "key": "voice",
+          "value": "personal"
+        },
+        {
+          "key": "statedPercent",
+          "value": "92"
+        },
+        {
+          "key": "basis",
+          "value": "12"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794937316"
+        }
+      ],
+      "nonce": "8f109763a0f89aa0a1e0d5c6c1b8e7158ec6d4d3d27cf47d0da19bd728831d10",
+      "outcome": [
+        {
+          "key": "loggedKg",
+          "value": "100000"
+        },
+        {
+          "key": "loggedReps",
+          "value": "12"
+        },
+        {
+          "key": "typedReserve",
+          "value": "2"
+        }
+      ],
+      "statedPercent": 92,
+      "kept": true
+    },
+    {
+      "commitment": "f770b19e034cd77c48fdc958d92a3d270904208c888e2b2f6e8ea7a25bd33038",
+      "anchoredIn": "2026-11-02",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "2"
+        },
+        {
+          "key": "kind",
+          "value": "set-promise"
+        },
+        {
+          "key": "exercise",
+          "value": "Front Foot Elevated Reverse Lunge (Dumbbell)"
+        },
+        {
+          "key": "loadKg",
+          "value": "225000"
+        },
+        {
+          "key": "reps",
+          "value": "10"
+        },
+        {
+          "key": "reserve",
+          "value": "2"
+        },
+        {
+          "key": "voice",
+          "value": "textbook"
+        },
+        {
+          "key": "statedPercent",
+          "value": "70"
+        },
+        {
+          "key": "basis",
+          "value": "9"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793660285"
+        }
+      ],
+      "nonce": "1790e1dbef660c753ea7ac6660a44cea659fd08f32e5202ff25c68eefba9a62c",
+      "outcome": [
+        {
+          "key": "loggedKg",
+          "value": "225000"
+        },
+        {
+          "key": "loggedReps",
+          "value": "10"
+        },
+        {
+          "key": "typedReserve",
+          "value": "2"
+        }
+      ],
+      "statedPercent": 70,
+      "kept": true
+    }
+  ],
+  "declinedCalls": [
+    {
+      "commitment": "029dacf8693d24e156290d151b897dd135b4d4f9a706d36a0f9e7247f724f82e",
+      "anchoredIn": "2026-11-17",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Single Arm Cable Pushdown"
+        },
+        {
+          "key": "reason",
+          "value": "longGap"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794937197"
+        }
+      ],
+      "nonce": "b4537ff8bf4d92de0601a2cf09912e4c65bcc86f42b39a147f7fbefdf2643d0a",
+      "reason": "longGap"
+    },
+    {
+      "commitment": "091fafd1440e0e80c341f038f452058315c8d81268b2ac485895112cd868c676",
+      "anchoredIn": "2026-11-02",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Wide Grip Lat Pulldown"
+        },
+        {
+          "key": "reason",
+          "value": "longGap"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793661769"
+        }
+      ],
+      "nonce": "0fe617044fa24ce49732bab62d5cfed46cac6d620ed610fa90efc53e203814d3",
+      "reason": "longGap"
+    },
+    {
+      "commitment": "17aa696fb7efa926c07b1cdda9c5cdcccdc65ccd0161673245ae15d6249be610",
+      "anchoredIn": "2026-11-30",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Walking Lunge"
+        },
+        {
+          "key": "reason",
+          "value": "deload"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1796079842"
+        }
+      ],
+      "nonce": "38d3ae74451dfb4864f790134b6f41abe0a55a454e0130757026d0a05f3d984f",
+      "reason": "deload"
+    },
+    {
+      "commitment": "1aa6493db3f68a66ad7fe9aaad0d20b5ae7957878144cd371a546f4797f8b21b",
+      "anchoredIn": "2026-11-02",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Incline Dumbbell Curl"
+        },
+        {
+          "key": "reason",
+          "value": "longGap"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793661769"
+        }
+      ],
+      "nonce": "c2b42d229071c063347cbb66fffdb8014a7daea5d67420de98fb4d2d52800982",
+      "reason": "longGap"
+    },
+    {
+      "commitment": "202c1ac2c57ed6eef7a5093f187f26a921c97e972883556bc22522fda49a25dc",
+      "anchoredIn": "2026-11-19",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Seated Cable Row"
+        },
+        {
+          "key": "reason",
+          "value": "deload"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795123032"
+        }
+      ],
+      "nonce": "4c8b73009d87a09c8d9a11759a1aa5a92298c3b91e77126eee05aeb4f4c68714",
+      "reason": "deload"
+    },
+    {
+      "commitment": "2040230633ea8f3ade495aa230f3af1ac0ad1badad42e34fa190d00eeca05522",
+      "anchoredIn": "2026-11-19",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Behind Back Barbell Shrug"
+        },
+        {
+          "key": "reason",
+          "value": "deload"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795123032"
+        }
+      ],
+      "nonce": "8cd6347e644a18ad88ac3e9f400848b15153afc590852a3a7b56e8f128cd55cf",
+      "reason": "deload"
+    },
+    {
+      "commitment": "2ac2d7bc84e4f9c924cb9e6e9587c26d583c4530e49fa8978a3ce4e15e4711d9",
+      "anchoredIn": "2026-11-03",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Hip Thrust"
+        },
+        {
+          "key": "reason",
+          "value": "longGap"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793747292"
+        }
+      ],
+      "nonce": "524b151ef7f855da59513251df1e7a4142433860f19e1c3665743bb6ed4dc53a",
+      "reason": "longGap"
+    },
+    {
+      "commitment": "2d919c5df89e3f25d4c97350914ae0958c9c723f10b5fe99310d6292e8da02d0",
+      "anchoredIn": "2026-11-30",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Incline Dumbbell Press"
+        },
+        {
+          "key": "reason",
+          "value": "longGap"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1796044395"
+        }
+      ],
+      "nonce": "26f5bef49a6241aee3dc8c0f38ce60f00e176f8c6e92e3f164ad72fe6e0965ef",
+      "reason": "longGap"
+    },
+    {
+      "commitment": "302c371d8dfb0be1591e9bc6ff03b948aca6b76d8226e6feff488b71ea45a552",
+      "anchoredIn": "2026-11-20",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Barbell Glute Bridge"
+        },
+        {
+          "key": "reason",
+          "value": "deload"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795215683"
+        }
+      ],
+      "nonce": "883db48951cf42afaefef9699dffd858bb01471b9c8910304f8c7523b85afc28",
+      "reason": "deload"
+    },
+    {
+      "commitment": "37bb588d410d1baad484d8d9318e7fbd33b999abac8921780001d0f3c63da003",
+      "anchoredIn": "2026-11-17",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Overhead Press"
+        },
+        {
+          "key": "reason",
+          "value": "neverSeen"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794937197"
+        }
+      ],
+      "nonce": "19cc0e5f74e25b3fd8036b46d02bf5ec5d3a2871668fe80537a18ec720246910",
+      "reason": "neverSeen"
+    },
+    {
+      "commitment": "38252e01844226d20ef9d5d29ed6e2c41950e12881adaa54c8a24b221c3a509d",
+      "anchoredIn": "2026-11-06",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Conventional Deadlift (Trap Bar)"
+        },
+        {
+          "key": "reason",
+          "value": "longGap"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793985686"
+        }
+      ],
+      "nonce": "e33db30208a5371bd4c01d5e15eecff3ba6e88b48abbe31951a2bebb4007efa1",
+      "reason": "longGap"
+    },
+    {
+      "commitment": "4b8e09b08ccd7185253e216f79b0f1949397fd879e75cd319b2b718f99f6c0b8",
+      "anchoredIn": "2026-11-02",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Leg Curl"
+        },
+        {
+          "key": "reason",
+          "value": "longGap"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793658687"
+        }
+      ],
+      "nonce": "3657d614a5894d4db7bdb856a164114f1315ccdaad6f31c28ad1dbf95cdfec69",
+      "reason": "longGap"
+    },
+    {
+      "commitment": "57f3e63b8d40384fc7ffcee0581efadbf6353ee88625617c19eb03777c092d3d",
+      "anchoredIn": "2026-11-20",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Front Foot Elevated Reverse Lunge (Dumbbell)"
+        },
+        {
+          "key": "reason",
+          "value": "deload"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795215683"
+        }
+      ],
+      "nonce": "7167bcbe40dd42aca3efd0ac5225620195a160d8c106549a0400f3c41184aec0",
+      "reason": "deload"
+    },
+    {
+      "commitment": "5825fb20e421d4e8f2f1e0b00615f49ab158600f39c73004768f01c56512ed5e",
+      "anchoredIn": "2026-11-30",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Barbell Front Squat"
+        },
+        {
+          "key": "reason",
+          "value": "deload"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1796079842"
+        }
+      ],
+      "nonce": "4210149553de5cd9bb76d879431a4a427fa4a245282b3311fd1afdbcb762a1b3",
+      "reason": "deload"
+    },
+    {
+      "commitment": "5ac24c39d96e056e856313be6c3d25d87a6fbe10db05fbc59e407d8689f3a171",
+      "anchoredIn": "2026-11-06",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Donkey Calf Raise"
+        },
+        {
+          "key": "reason",
+          "value": "longGap"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793985686"
+        }
+      ],
+      "nonce": "48938884f607cd56776330bf5742562ab3d150cf9bffed71f630207c7361dac3",
+      "reason": "longGap"
+    },
+    {
+      "commitment": "694ecb52c5db4433825083f2f69fa1c9596384b1f26f6e5983e8338920713b70",
+      "anchoredIn": "2026-11-13",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Leg Extension"
+        },
+        {
+          "key": "reason",
+          "value": "longGap"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794611334"
+        }
+      ],
+      "nonce": "3bc643f8a154aa3779c233a43c204a80656663f61db978935363ffd859c0c2c7",
+      "reason": "longGap"
+    },
+    {
+      "commitment": "86993504daf5451dec3acb46d2be7cb77f6efc85db027a7ee7ffba0e58ed3fbe",
+      "anchoredIn": "2026-11-13",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Barbell Glute Bridge"
+        },
+        {
+          "key": "reason",
+          "value": "longGap"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794611090"
+        }
+      ],
+      "nonce": "b42a2f730c5344044e5149e6176c774dba7253f1f102628c191a4dae846eb300",
+      "reason": "longGap"
+    },
+    {
+      "commitment": "8d0533a6bc927c2a6a4529021ae3fad3818e6fe61d4870c2c62cecbdd7bb8019",
+      "anchoredIn": "2026-11-30",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Leg Curl"
+        },
+        {
+          "key": "reason",
+          "value": "deload"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1796079842"
+        }
+      ],
+      "nonce": "d206d8fe1fced6285d65ffc1f8a13913445b80a8ff8716ad512d788e03714d66",
+      "reason": "deload"
+    },
+    {
+      "commitment": "8e9e776f3e37bc005da4978f30fad6ff26937270189c724f5f9ac90e2b6ce6d7",
+      "anchoredIn": "2026-11-06",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Incline Dumbbell Curl"
+        },
+        {
+          "key": "reason",
+          "value": "longGap"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794006025"
+        }
+      ],
+      "nonce": "e04b9d009b8239fb3aed740ddbf24dd1e665d345dfc1eefbadd2e2896fd95855",
+      "reason": "longGap"
+    },
+    {
+      "commitment": "9618812a058b2d3df7aee053b09fb873f16dcd6f3635be68c78de0e2fe34fe83",
+      "anchoredIn": "2026-11-18",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Belt Squat"
+        },
+        {
+          "key": "reason",
+          "value": "deload"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795042527"
+        }
+      ],
+      "nonce": "b5dadd6816e682b656429dd9442ef9cbd257f2a4ab2b79bed92895f9b4176c20",
+      "reason": "deload"
+    },
+    {
+      "commitment": "97fa8a095fe50a6035b02a826b3a97e6685da2df40e4d8454b9dd6ea67270e6d",
+      "anchoredIn": "2026-11-18",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Leg Curl"
+        },
+        {
+          "key": "reason",
+          "value": "deload"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795042527"
+        }
+      ],
+      "nonce": "58866e6cf43749c863a51ee7a019457d416e6b43de1be46ae8f083ddfd5ce55b",
+      "reason": "deload"
+    },
+    {
+      "commitment": "a4c36437b7dd82e198b62734ea8727f581a8842c13951aafeec4cdcaf27bb05a",
+      "anchoredIn": "2026-11-19",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Overhead Press"
+        },
+        {
+          "key": "reason",
+          "value": "deload"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795123032"
+        }
+      ],
+      "nonce": "755d13fb9ea7539f77f5709577cf32605a81017f1362a87bcdc21371b8cf35a2",
+      "reason": "deload"
+    },
+    {
+      "commitment": "a76ffd22841c4edd9056376c52de15aaeb66a2e3d6fa8c540663680b51c4771d",
+      "anchoredIn": "2026-11-02",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Seated Cable Row"
+        },
+        {
+          "key": "reason",
+          "value": "longGap"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793661769"
+        }
+      ],
+      "nonce": "8305b8d37aa58480083a9db73b3b5945e1b7547af00f1a2a4912354d4c48478c",
+      "reason": "longGap"
+    },
+    {
+      "commitment": "ac5f737a7d35515c87937bbe891981e78b451c1e9db3bf5679a56ac9d2aafd59",
+      "anchoredIn": "2026-11-19",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Chin-Up"
+        },
+        {
+          "key": "reason",
+          "value": "neverSeen"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795124864"
+        }
+      ],
+      "nonce": "f366785dd4cbf9395b205545cfb03a326285aa3a96dbe3394f00b60ec229e173",
+      "reason": "neverSeen"
+    },
+    {
+      "commitment": "acbdb1fbb644a0dc857c44279c95f68f0fea4f76264657efbce7747e60456329",
+      "anchoredIn": "2026-11-12",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Single Arm Cable Pushdown"
+        },
+        {
+          "key": "reason",
+          "value": "longGap"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794519000"
+        }
+      ],
+      "nonce": "d2867ae96165172b0c3e7ca90dcd864b654f16369aa5f26804e36dc9db257ad9",
+      "reason": "longGap"
+    },
+    {
+      "commitment": "aec60750de452a11e99f1345bc6d3f26888323086e82f06172e18d94c1af4887",
+      "anchoredIn": "2026-11-02",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Dumbbell Bench Press"
+        },
+        {
+          "key": "reason",
+          "value": "longGap"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793661769"
+        }
+      ],
+      "nonce": "785375d002b0a6a6feb6b9fee1fbbf60c376f7bd56988223298bb9bf04c11a0f",
+      "reason": "longGap"
+    },
+    {
+      "commitment": "b011ec1316e4d45231998df5bd8341b8c468c6876eb6eb74154f9cf8372544d2",
+      "anchoredIn": "2026-11-03",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Chest Supported Row"
+        },
+        {
+          "key": "reason",
+          "value": "longGap"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793746972"
+        }
+      ],
+      "nonce": "2f7436f93816fbda441e19f2e9d984b46486dce45771eb3a5c4856643b32cc27",
+      "reason": "longGap"
+    },
+    {
+      "commitment": "b114caf017cc5a6146aa20c2ecb2fe59daef5f76e90edd359dcbab7db14771a2",
+      "anchoredIn": "2026-11-30",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Barbell Glute Bridge"
+        },
+        {
+          "key": "reason",
+          "value": "deload"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1796079842"
+        }
+      ],
+      "nonce": "9849170586223176df97f5e855991a5d4bba57d000b3a2470248d6d69e21010c",
+      "reason": "deload"
+    },
+    {
+      "commitment": "b233b1a27f5c394672ea3e8209c65d7da5a8cd5d2cbc4a2d16ff5e7a7137118a",
+      "anchoredIn": "2026-11-19",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Dumbbell Bench Press"
+        },
+        {
+          "key": "reason",
+          "value": "deload"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795123032"
+        }
+      ],
+      "nonce": "3852f034baa165aff355014e6e5c3a90714a1f4cf96a412a8f328ec8351cc960",
+      "reason": "deload"
+    },
+    {
+      "commitment": "c5f3cd55034a19d8c64f8cc931c5d9ff6d7c2a40eadfc6b15b67c7653dfb40c9",
+      "anchoredIn": "2026-11-19",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Wide Grip Lat Pulldown"
+        },
+        {
+          "key": "reason",
+          "value": "deload"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795123032"
+        }
+      ],
+      "nonce": "3490ed0e6806eb5d4dea98f4763af990171e60cc6129cbd459db584e4e64a5b0",
+      "reason": "deload"
+    },
+    {
+      "commitment": "d06803c72168fd91ddc07aa308b9b5f0f85660b0974cb9c3baccb3262ee4597f",
+      "anchoredIn": "2026-11-02",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Seated Dumbbell Lateral Raise"
+        },
+        {
+          "key": "reason",
+          "value": "longGap"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793661769"
+        }
+      ],
+      "nonce": "d0f05d309f98a5c5c138e57bda403211fdec39cb757c436d447021456370584e",
+      "reason": "longGap"
+    },
+    {
+      "commitment": "d0a04a019fb96ceb8266f2ea67ccf37b924d0b37ba6c53093fee87b04a297cb7",
+      "anchoredIn": "2026-11-05",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Barbell Back Squat"
+        },
+        {
+          "key": "reason",
+          "value": "longGap"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793918036"
+        }
+      ],
+      "nonce": "d14bffcff1423578476ba2307aa2011bf85b4405681ccf1df5a31c936cacc00e",
+      "reason": "longGap"
+    },
+    {
+      "commitment": "d6042867d673d33e2d0b81b07f1d15467eb313a76233b2bb6a8e26c5a110a053",
+      "anchoredIn": "2026-11-20",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Belt Squat"
+        },
+        {
+          "key": "reason",
+          "value": "deload"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795215683"
+        }
+      ],
+      "nonce": "a43fc52b023717946162ffd75590d5014003fdd4cb23beb3bb6d0c477dc54810",
+      "reason": "deload"
+    },
+    {
+      "commitment": "d617bd3f4a3d41471ad0696f51871c1a48ed89f2095dacc4dafd1ca27b74454a",
+      "anchoredIn": "2026-11-03",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Overhead Press"
+        },
+        {
+          "key": "reason",
+          "value": "neverSeen"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1793746972"
+        }
+      ],
+      "nonce": "121be9a2d9385e2bdcc4ec51219961bb814f3cfd0af914826a3cc31d9b3972a8",
+      "reason": "neverSeen"
+    },
+    {
+      "commitment": "dc911c06ef84872ea65434ae8f67f1a3980d612b097111dc4be968165a73389b",
+      "anchoredIn": "2026-11-18",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Conventional Deadlift"
+        },
+        {
+          "key": "reason",
+          "value": "deload"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1795042527"
+        }
+      ],
+      "nonce": "c13e46308c0d93750ee046a8a91ac2c9c0f4e8c3ac24c6ba89f4e081408261b6",
+      "reason": "deload"
+    },
+    {
+      "commitment": "f0b3e0e3d94e6bd63e91d6b4a126dfba587db96f33b52ac2f09e78d76903eec2",
+      "anchoredIn": "2026-11-17",
+      "fields": [
+        {
+          "key": "protocol",
+          "value": "3"
+        },
+        {
+          "key": "kind",
+          "value": "session-declined"
+        },
+        {
+          "key": "exercise",
+          "value": "Barbell Bulgarian Split Squat"
+        },
+        {
+          "key": "reason",
+          "value": "longGap"
+        },
+        {
+          "key": "sealedFor",
+          "value": "1794955166"
+        }
+      ],
+      "nonce": "0a79c16c23c36b53be7daa7764a1927b73f58d11ddaea2d9729c43c2f5c52a06",
+      "reason": "longGap"
+    }
+  ],
+  "retention": []
+}
